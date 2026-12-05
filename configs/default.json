@@ -1,0 +1,10 @@
+{
+  "dev_seed": 1,
+  "test_seed": 2026,
+  "dev_households": 60,
+  "test_households": 300,
+  "n_days": 180,
+  "k_grid": [2.0, 2.5, 3.0, 3.5, 4.0],
+  "target_false_alerts_per_household_month": 0.5,
+  "engine": {"min_signals": 2, "span": 2, "window": 28, "warmup": 21, "cooldown": 7}
+}
